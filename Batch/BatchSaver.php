@@ -1,7 +1,7 @@
 <?php
 namespace Octava\Component\Replication\Batch;
 
-use Doctrine\DBAL\DBALException;
+use Doctrine\DBAL\Exception as DBALException;
 use Doctrine\ORM\EntityManager;
 use Monolog\Handler\NullHandler;
 use Symfony\Bridge\Monolog\Logger;

@@ -1,7 +1,7 @@
 <?php
 namespace Octava\Component\Replication\DBAL;
 
-use Doctrine\DBAL\DBALException;
+use Doctrine\DBAL\Exception as DBALException;
 use Doctrine\DBAL\Query\QueryBuilder;
 use Octava\Component\Replication\Exception\DBALWalkerException;
 use Octava\Component\Replication\WalkerInterface;
