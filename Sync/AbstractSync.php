@@ -4,7 +4,7 @@ namespace Octava\Component\Replication\Sync;
 use Monolog\Handler\NullHandler;
 use Octava\Component\Replication\Batch\BatchReport;
 use Octava\Component\Replication\Batch\BatchSaver;
-use Symfony\Bridge\Monolog\Logger;
+use Monolog\Logger;
 
 /**
  * Class AbstractSync
