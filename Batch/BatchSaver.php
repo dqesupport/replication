@@ -226,7 +226,7 @@ class BatchSaver
                 $this->getLogger()
                     ->debug('Try exec query', ['query' => $query]);
 
-                $result = $connection->exec($query);
+                $result = $connection->executeStatement($query);
                 $connection->commit();
 
                 $continue = false;
@@ -305,7 +305,7 @@ class BatchSaver
         } elseif (is_bool($value)) {
             $result = $value ? 1 : 0;
         } else {
-            $result = $connection->quote($value, $type);
+            $result = $connection->quote((string) $value);
         }
         return $result;
     }

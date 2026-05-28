@@ -35,7 +35,7 @@ class Walker
             $errors = $maxAttempts;
             while (true) {
                 try {
-                    $rows = $queryBuilder->setFirstResult($offset)->execute()->fetchAll();
+                    $rows = $queryBuilder->setFirstResult($offset)->executeQuery()->fetchAllAssociative();
                     break;
                 } catch (DBALException $e) {
                     if ($errors-- == 0) {

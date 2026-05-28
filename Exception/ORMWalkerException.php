@@ -1,9 +1,9 @@
 <?php
 namespace Octava\Component\Replication\Exception;
 
-use Doctrine\ORM\ORMException;
+use Doctrine\ORM\Exception\ORMException;
 
-class ORMWalkerException extends ORMException
+class ORMWalkerException extends \RuntimeException implements ORMException
 {
 
 }
