@@ -41,7 +41,6 @@ class Walker
                     if ($errors-- == 0) {
                         throw $e;
                     }
-                    $queryBuilder->getConnection()->connect();
                 }
             }
             call_user_func($callback, $rows, $offset, $limit);
